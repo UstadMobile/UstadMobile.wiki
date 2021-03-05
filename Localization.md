@@ -18,5 +18,6 @@ If you don't have sufficient Internet access, you can use OmegaT to translate of
 
 You'll need these downloads as per the videos:
 
-* Translation memory file: [weblate-memory.tmx](https://www.ustadmobile.com/files/translation/weblate-memory.tmx). Place this in the TM folder of the OmegaT project as per the video.
-* Microsoft Terminology : You can download the Microsoft Terminology from any language except Dari (fa-AF) directly from the [Microsoft Language Portal Website](https://www.microsoft.com/en-us/language/Terminology?rtc=1). If translating to Dari, use [this link](https://www.ustadmobile.com/files/translation/MicrosoftTermCollection-Dari.tbx). 
+* **OmegaT translation software** (version 5.4.2): [https://omegat.org/download](https://omegat.org/download). Download it and install it on your computer. If you are using Windows, you probably want the version called "Windows with 64-bit JRE".
+* **Translation memory file**: [weblate-memory.tmx](https://www.ustadmobile.com/files/translation/weblate-memory.tmx). Place this in the TM folder of the OmegaT project as per the video.
+* **Microsoft Terminology** : You can download the Microsoft Terminology directly from the [Microsoft Language Portal Website](https://www.microsoft.com/en-us/language/Terminology?rtc=1). If translating to Dari, use [this link](https://www.ustadmobile.com/files/translation/MicrosoftTermCollection-Dari.tbx) instead of downloading from Microsoft (it is fixed to work with OmegaT). 
