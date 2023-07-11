@@ -17,7 +17,7 @@ management system (LMS) built from the ground up to work with or without connect
 
 [User help and instruction manuals](https://ustadmobile.readthedocs.org)
 
-Contributing (development, translations, etc) : [CONTRIBUTING.md](https://github.com/UstadMobile/UstadMobile/blob/dev-mvvm-primary/CONTRIBUTING.md)
+[Contributing (development, translations, feature suggestions, bug reporting](https://github.com/UstadMobile/UstadMobile/blob/dev-mvvm-primary/CONTRIBUTING.md)
 
-For questions about contributing collaboration: [Discord - https://discord.gg/WHe35Sbsg4](https://discord.gg/WHe35Sbsg4).
+[Discord channel for questions about contributing collaboration](https://discord.gg/WHe35Sbsg4)
 
